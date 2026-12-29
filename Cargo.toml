@@ -1,0 +1,11 @@
+[package]
+name = "espack-rust"
+version = "0.1.0"
+edition = "2021"
+description = "Pack a directory into a bootable ESP (EFI System Partition) disk image - clean-room Rust rewrite of ventoy/espack"
+license = "GPL-3.0-or-later"
+repository = "https://github.com/owlsfiles-ai/espack-rust"
+
+[profile.release]
+opt-level = 3
+strip = true
